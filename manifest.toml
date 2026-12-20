@@ -6,7 +6,7 @@ name = "Docmost"
 description.en = "Collaborative wiki and documentation"
 description.fr = "Wiki collaboratif et documentation"
 
-version = "0.98.1~ynh1"
+version = "0.98.2~ynh1"
 
 maintainers = ["otm33GH", "eric_G"]
 
@@ -41,8 +41,8 @@ ram.runtime = "500M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/orhtej2/docmost-build/releases/download/v0.98.1/docmost.tar.gz"
-    sha256 = "84fa526607cb2bfdaf2f8ecd38891f1ee0aa16aa81674c6285faf5b7e52ecce8"
+    url = "https://github.com/orhtej2/docmost-build/releases/download/v0.98.2/docmost.tar.gz"
+    sha256 = "416f76cd2ea2a1c77780564c8ae25322fcd2318a8333f294d85515fad1551a8d"
     
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/orhtej2/docmost-build"
